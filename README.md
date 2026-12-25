@@ -1,4 +1,8 @@
 ﻿# Flixter
+
+> [!NOTE]
+> This is old Android coursework, kept as an archive. It isn't maintained, and the app may no longer build or run.
+
 Flix is an app that allows users to browse movies from the [The Movie Database API](http://docs.themoviedb.apiary.io/#).
 
 Submitted by: **Christopher Obando**
